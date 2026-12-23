@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  --craie: #fafaf7;
+  --sauge-pale: #e8f0ea;
+  --foret: #1c3a2c;
+  --foret-hover: #142b20;
+  --miel: #9e5e24;
+  --encre: #16201b;
+  --encre-douce: #44534b;
+  --bordure: #d6e0d8;
+}
+
+@theme inline {
+  --color-craie: var(--craie);
+  --color-sauge-pale: var(--sauge-pale);
+  --color-foret: var(--foret);
+  --color-foret-hover: var(--foret-hover);
+  --color-miel: var(--miel);
+  --color-encre: var(--encre);
+  --color-encre-douce: var(--encre-douce);
+  --color-bordure: var(--bordure);
+
+  /* Semantic aliases for legacy references */
+  --color-lin: var(--craie);
+  --color-avoine: var(--sauge-pale);
+  --color-sauge: var(--foret);
+  --color-sauge-deep: var(--foret-hover);
+  --color-terre: var(--miel);
+  --color-encre-soft: var(--encre-douce);
+  --color-line: var(--bordure);
+
+  --font-display: var(--font-bricolage);
+  --font-sans: var(--font-instrument);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--craie);
+  color: var(--encre);
+  font-family: var(--font-instrument), "Segoe UI", system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+::selection {
+  background: #cfe0d4;
+  color: var(--encre);
+}
+
+:focus-visible {
+  outline: 2px solid var(--foret);
+  outline-offset: 3px;
+}
+
+.font-display {
+  font-family: var(--font-bricolage), "Segoe UI", system-ui, sans-serif;
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background: rgb(22 32 27 / 0.48);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
